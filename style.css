@@ -1,0 +1,245 @@
+body {
+   background: url("1.jpg");
+   background-size: cover;
+   height: 100vh;
+}
+
+.bc_right {
+   text-align: right;
+}
+
+.bc_content {
+   margin-top: 30px;
+}
+
+#bc_mobile_head {
+   margin-top: 0px;
+}
+
+#timeDate{
+    color: #00ff00;
+}
+
+#times{
+    color: #00ff00;
+}
+.icon {
+   width: 1em;
+   height: 1em;
+   vertical-align: -0.15em;
+   fill: currentColor;
+   overflow: hidden;
+   padding-right: 2px;
+}
+
+.img-avatar {
+   display: inline-block !important;
+   width: 128px;
+   height: 128px;
+}
+
+.img-avatar-thumb {
+   margin: 5px;
+   -webkit-box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.4);
+   box-shadow: 0 0 0 5px rgba(255, 255, 255, 0.4);
+}
+
+.bc_a {
+   width: auto;
+   word-wrap: break-word;
+   font-size: 12pt;
+   padding: 5px 15px;
+   text-align: center;
+   text-transform: uppercase;
+   transition: 0.5s;
+   background-size: 200% auto;
+   color: white;
+   box-shadow: 0 0 2px #eee;
+   border-radius: 25px;
+}
+
+.bc_center {
+   text-align: center;
+}
+
+.bc_box {
+   padding:10px;
+   border-radius: 0;
+}
+
+.bc_mbl {
+   backdrop-filter: blur(10px);
+   box-shadow: 0 1px 30px 1px rgba(0, 0, 0, .3);
+   border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+   border-left: 1px solid rgba(255, 255, 255, 0.4);
+   color: #FFFFFF;
+}
+
+#bc_name {
+   font-size: 18pt;
+   margin: 5px 5px 0 0;
+}
+
+#bc_tip {
+   padding: 5px 0;
+}
+
+.btn {
+   width: auto;
+   word-wrap: break-word;
+   margin: 2px;
+   padding: 0px 5px;
+   font-size: 12pt;
+   text-align: center;
+   text-transform: uppercase;
+   transition: 0.5s;
+   background-size: 200% auto;
+   color: white;
+   box-shadow: 0 0 2px #eee;
+   border-radius: 25px;
+}
+
+.btn:hover {
+   background-position: right center;
+   color: #FFFFFF;
+}
+
+.btn-orange {
+   background-image: linear-gradient(to right, #f6d365 0%, #fda085 51%, #f6d365 100%);
+}
+
+.btn-purple {
+   background-image: linear-gradient(to right, #fbc2eb 0%, #a6c1ee 51%, #fbc2eb 100%);
+}
+
+.btn-green {
+   background-image: linear-gradient(to right, #84fab0 0%, #8fd3f4 51%, #84fab0 100%);
+}
+
+.btn-blue {
+   background-image: linear-gradient(to right, #a1c4fd 0%, #c2e9fb 51%, #a1c4fd 100%);
+}
+
+.btn-yellow {
+   background-image: linear-gradient(to right, #ffecd2 0%, #fcb69f 51%, #ffecd2 100%);
+}
+
+#bc_foot {
+   text-align: center;
+}
+
+@media screen and (min-width:768px) {
+   body {
+      background: url("2.jpg");
+      background-size: cover;
+      height: 100vh;
+   }
+
+   .bc_content {
+      margin-top: 15px;
+   }
+
+   #bc_foot {
+      padding: 5px;
+   }
+	.bc-xs3{display: none;}
+}
+
+ /* 以下内容为右下角通知栏容器样式 - 增强版 */
+        .notification {
+            position: fixed;
+            bottom: 20px;
+            right: -350px; /* 初始位置隐藏在右侧 */
+            width: 300px;
+            padding: 20px;
+            background: linear-gradient(145deg, #f8f9fa, #e9ecef);
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+            transition: all 0.6s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+            opacity: 0;
+            transform: scale(0.8);
+            cursor: pointer;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        /* 显示时的动画效果 */
+        .notification.active {
+            right: 20px;
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        /* 悬停效果 */
+        .notification:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+        }
+
+        /* 关闭按钮样式 - 增强版 */
+        .close-btn {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            width: 24px;
+            height: 24px;
+            border: none;
+            background: #ff6b6b;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .close-btn::before,
+        .close-btn::after {
+            content: '';
+            position: absolute;
+            width: 14px;
+            height: 2px;
+            background: white;
+            transition: all 0.3s ease;
+        }
+
+        .close-btn::before { transform: rotate(45deg); }
+        .close-btn::after { transform: rotate(-45deg); }
+
+        .close-btn:hover {
+            transform: rotate(90deg) scale(1.1);
+            background: #ff5252;
+        }
+
+        /* 内容样式美化 */
+        .notification-content {
+            position: relative;
+            padding-right: 30px;
+        }
+
+        .notification h3 {
+            margin: 0 0 15px 0;
+            color: #2d3436;
+            font-size: 1.2em;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .notification h3::before {
+            content: '✨';
+            font-size: 1.4em;
+        }
+
+        .notification p {
+            margin: 0;
+            color: #636e72;
+            line-height: 1.6;
+            font-size: 0.95em;
+        }
+
+        /* 入场动画 */
+        @keyframes float {
+            0% { transform: translateY(100px); opacity: 0; }
+            100% { transform: translateY(0); opacity: 1; }
+        }
+
